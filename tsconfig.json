@@ -1,0 +1,10 @@
+{
+  "extends": "@react-native/typescript-config",
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    "App.js",
+    "src/screens/MyPosts/MyPosts.js"
+  ],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
